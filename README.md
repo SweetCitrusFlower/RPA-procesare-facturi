@@ -1,10 +1,10 @@
-# 🧾 Robot RPA – Procesarea facturilor (UiPath)
+# Robot RPA – Procesarea facturilor (UiPath)
 
 Robot software construit în **UiPath Studio** pentru automatizarea fluxului complet de gestionare a facturilor primite pe email: descărcarea atașamentelor PDF, extragerea și validarea datelor, centralizarea lor în Excel, înregistrarea într-o aplicație web și trimiterea de remindere pentru facturile care se apropie de scadență.
 
 ---
 
-## 📋 Cuprins
+## Cuprins
 
 - [Prezentare generală](#-prezentare-generală)
 - [Funcționalități](#-funcționalități)
