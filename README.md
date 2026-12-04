@@ -3,24 +3,6 @@
 Robot software construit în **UiPath Studio** pentru automatizarea fluxului complet de gestionare a facturilor primite pe email: descărcarea atașamentelor PDF, extragerea și validarea datelor, centralizarea lor în Excel, înregistrarea într-o aplicație web și trimiterea de remindere pentru facturile care se apropie de scadență.
 
 ---
-
-## Cuprins
-
-- [Prezentare generală](#-prezentare-generală)
-- [Funcționalități](#-funcționalități)
-- [Arhitectura proiectului](#-arhitectura-proiectului)
-- [Fișierul de configurare](#-fișierul-de-configurare)
-- [Formularul web](#-formularul-web-google-forms)
-- [Selectori](#-selectori)
-- [Tratarea excepțiilor](#-tratarea-excepțiilor)
-- [Date de test](#-date-de-test)
-- [Cerințe acoperite](#-cerințe-acoperite)
-- [Rulare](#-rulare)
-- [Echipa](#-echipa)
-- [Concepte cheie](#-concepte-cheie)
-
----
-
 ## Prezentare generală
 
 Robotul preia toate sarcinile repetitive pe care un angajat dintr-o firmă le face deja: primește facturi pe email, le deschide una câte una, copiază datele într-un Excel, le introduce manual în sistemul de contabilitate (ERP) și urmărește scadențele:
@@ -226,9 +208,9 @@ Robotul este testat pe **5 seturi de date diferite**, pentru a demonstra că nu 
 
 | Membru | Nume | Workflow-uri | Cerințe |
 |---|---|---|---|
-| #1 | Hancu Alexandru-Andrei (@SweetCitrusFlower) | Main, Config, citire email, salvare atașamente, trimitere remindere | 1, 10, 11, 14 |
-| #2 | Marinica Liviu (@LiviuMm)| Extragere din PDF (nativ + OCR), Document Understanding | 4, 12 |
-| #3 | | Excel centralizator, completare formular web | 3, 5, 8 |
+| #1 | Hancu Alexandru-Andrei | Main, Config, citire email, salvare atașamente, trimitere remindere | 1, 10, 11, 14 |
+| #2 | Marinica Liviu | Extragere din PDF (nativ + OCR), Document Understanding | 4, 12 |
+| #3 | Petre Eduard Ștefănuț | Excel centralizator, completare formular web | 3, 5, 8 |
 | Toți | - |Excepții în workflow-urile proprii, testare pe 5 seturi de date | 2, 6, 7 |
 
 ### Etape de dezvoltare
