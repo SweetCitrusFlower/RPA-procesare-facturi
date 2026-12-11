@@ -183,6 +183,7 @@ Robotul este testat pe **5 seturi de date diferite**, pentru a demonstra că nu 
 | 6 | Minimum 4 excepții tratate | Try Catch, Throw, Retry Scope, Element Exists |
 | 7 | Funcționează pe 5 date de test | Testare pe 5 seturi |
 | 8 | 2 selectori dinamici | Monedă, număr factură / furnizor |
+| 10 | Email (citire sau trimitere) | Trimitem raportul sau remindere |
 | 11 | Orchestrator (opțional) | Asset sau Schedule |
 | 12 | AI – Document Understanding | Extractorul pre-antrenat *Invoices* |
 | 14 | Fișier de configurare | Config.xlsx |
